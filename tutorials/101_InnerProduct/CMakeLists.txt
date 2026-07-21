@@ -1,0 +1,2 @@
+add_executable(101_InnerProduct main.cpp)
+target_link_libraries(101_InnerProduct PUBLIC core_helpers)
